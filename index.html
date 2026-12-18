@@ -3,37 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Документы приложений Thorw Interactive</title>
+  <title>RanksUp — документы Thorw Interactive</title>
   <style>
-    body { max-width: 800px; margin: auto; padding: 24px; font: 16px/1.6 system-ui, sans-serif; color: #202124; }
+    body {
+      max-width: 800px;
+      margin: auto;
+      padding: 24px;
+      font: 16px/1.6 system-ui, sans-serif;
+      color: #202124;
+    }
+
     a { color: #0756a6; }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a {
+      padding: 6px 12px;
+      border: 1px solid currentColor;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    nav a[aria-current="true"] {
+      background: #0756a6;
+      border-color: #0756a6;
+      color: #fff;
+    }
+
+    section { scroll-margin-block-start: 7rem; }
   </style>
 </head>
 <body>
-  <h1>Документы приложений Thorw Interactive</h1>
+  <h1>RanksUp</h1>
+  <nav aria-label="Язык страницы">
+    <a href="#ru" lang="ru">Русский</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
 
-  <h2>RanksUp</h2>
-  <p>Официальные документы приложения RanksUp (<code>com.mycompany.rankup</code>). Разработчик: Thorw Interactive.</p>
-  <ul>
-    <li><a href="privacy-policy_ranksup.html">Политика конфиденциальности</a></li>
-    <li><a href="terms_ranksup.html">Условия использования</a></li>
-    <li><a href="delete-account-ranksup.html">Удаление профиля и данных</a></li>
-  </ul>
+  <main>
+    <section id="ru" lang="ru" data-title="RanksUp — документы Thorw Interactive">
+      <p>Документы приложения RanksUp (<code>com.mycompany.rankup</code>). Выберите магазин, из которого установлена игра.</p>
+      <h2>Google Play</h2>
+      <ul>
+        <li><a href="privacy-policy_ranksup.html">Политика конфиденциальности Google Play</a></li>
+        <li><a href="terms_ranksup.html">Условия использования Google Play</a></li>
+      </ul>
+      <h2>RuStore</h2>
+      <ul>
+        <li><a href="privacy-policy-rustore-ranksup.html">Политика конфиденциальности RuStore</a></li>
+        <li><a href="terms-rustore-ranksup.html">Пользовательское соглашение RuStore</a></li>
+      </ul>
+      <p><a href="delete-account-ranksup.html">Удаление профиля и данных</a> для обеих версий.</p>
+      <p>По вопросам об игре пишите на <a href="mailto:thorwpersonal@gmail.com">thorwpersonal@gmail.com</a>.</p>
+    </section>
 
-  <h2>PixelPaintMaker</h2>
-  <p>Документы редактора PixelPaintMaker (<code>com.officialthorw.ppm</code>).</p>
-  <ul>
-    <li><a href="privacy-policy-pixelpaintmaker.html">Политика конфиденциальности</a></li>
-    <li><a href="terms-pixelpaintmaker.html">Условия использования</a></li>
-  </ul>
+    <section id="en" lang="en" data-title="RanksUp — Documents from Thorw Interactive">
+      <p>Documents for RanksUp (<code>com.mycompany.rankup</code>) on Google Play and RuStore.</p>
+      <h2>Privacy and account deletion</h2>
+      <ul>
+        <li><a href="privacy-policy-ranksup-en.html">Privacy Policy</a></li>
+        <li><a href="delete-account-ranksup-en.html">Account and data deletion</a></li>
+      </ul>
+      <h2>Terms of use</h2>
+      <ul>
+        <li><a href="terms-ranksup-en.html">Terms of use for Google Play and RuStore</a></li>
+      </ul>
+      <p>For help, email <a href="mailto:thorwpersonal@gmail.com">thorwpersonal@gmail.com</a>.</p>
+    </section>
+  </main>
 
-  <h2>Deep: Sector Zero</h2>
-  <p>Документы игры Deep: Sector Zero (<code>com.thorwinteractive.deepsectorzero</code>).</p>
-  <ul>
-    <li><a href="privacy-policy_deepsectorzero.html">Политика конфиденциальности</a></li>
-    <li><a href="terms_deepsectorzero.html">Условия использования</a></li>
-  </ul>
+  <script>
+    const navigation = document.querySelector('nav');
+    const languageLinks = navigation.querySelectorAll('a');
+    const sections = document.querySelectorAll('main section');
 
-  <p>Контакт: <a href="mailto:thorwpersonal@gmail.com">thorwpersonal@gmail.com</a>.</p>
+    function showLanguage() {
+      const language = location.hash === '#en' ? 'en' : 'ru';
+      document.documentElement.lang = language;
+      document.title = document.getElementById(language).dataset.title;
+      navigation.setAttribute('aria-label', language === 'en' ? 'Page language' : 'Язык страницы');
+
+      for (const section of sections) {
+        section.hidden = section.id !== language;
+      }
+
+      for (const link of languageLinks) {
+        if (link.hash === '#' + language) {
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      }
+    }
+
+    showLanguage();
+    window.addEventListener('hashchange', showLanguage);
+  </script>
 </body>
 </html>

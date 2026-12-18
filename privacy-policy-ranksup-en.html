@@ -4,31 +4,46 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RanksUp Privacy Policy</title>
-  <style>body{max-width:860px;margin:auto;padding:24px;font:16px/1.6 system-ui,sans-serif;color:#202124}h1,h2{line-height:1.3}a{color:#0756a6}</style>
+  <style>
+    body{max-width:860px;margin:auto;padding:24px;font:16px/1.65 system-ui,sans-serif;color:#202124}
+    h1,h2{line-height:1.28}h2{margin-top:1.75em}a{color:#0756a6;overflow-wrap:anywhere}
+    footer{margin-top:2em;padding-top:1em;border-top:1px solid #d5d9de}
+  </style>
 </head>
 <body>
+  <main>
   <h1>RanksUp Privacy Policy</h1>
-  <p>Revision date: December 18, 2026. RanksUp for Android (<code>com.mycompany.rankup</code>) is published by Thorw Interactive on Google Play and Official Thorw on RuStore. The app’s data controller is IL’IA STANISLAVOVICH KOLOMOETS. Contact <a href="mailto:thorwpersonal@gmail.com">thorwpersonal@gmail.com</a> for privacy and data requests.</p>
+  <p>Revision date: December 18, 2026. RanksUp for Android (<code>com.mycompany.rankup</code>) is listed as Thorw Interactive on Google Play and Official Thorw on RuStore. The data controller is IL'IA STANISLAVOVICH KOLOMOETS. For privacy and data requests, contact <a href="mailto:thorwpersonal@gmail.com">thorwpersonal@gmail.com</a>.</p>
 
-  <h2>Game data and your online account</h2>
-  <p>The game stores your progress, virtual resources, settings, age confirmation, and advertising and analytics choices on your device. If you open online features such as your profile, leaderboard or friends list, Firebase Authentication creates an anonymous account. The game stores your account ID, login tokens, display name and player code on your device.</p>
-  <p>Google Cloud Firestore stores the account ID, player code, display name, game statistics, rankings, friends, requests, blocks, and any reports you submit. Other players can see your display name and public profile statistics. Reports include the participants’ IDs, context, reason, time and any details you enter. They are available to the developer for moderation.</p>
-  <p>After sign-in, the game syncs a private copy of your progress so it can be restored. New copies contain the progress without local device settings or privacy choices. You can manually refresh the cloud copy in your profile.</p>
+  <h2>1. Information on your device</h2>
+  <p>The game stores your progress, virtual items, settings, age confirmation, selected region and the date and version of your choices about ad personalization and analytics on your device. If you use an online account, your account ID, credentials, display name and player code are stored locally. Basic online account creation does not require an email address or phone number.</p>
+  <p>Your selected region helps choose your online server. Changing regions may change the server and reset previous choices about ad personalization and analytics.</p>
 
-  <h2>Advertising and analytics choices</h2>
-  <p>If you allow personalized ads, Yandex Mobile Ads and participating ad providers may receive your Android advertising ID, IP address, device, app and connection information, and interactions with ads to serve and measure advertising. You can play without ads.</p>
-  <p>If you separately enable usage analytics, AppMetrica receives device and technical identifiers, information about sessions, and gameplay and ad interaction events. These are used to understand how the game is used. The game’s separate analytics integration disables advertising ID tracking, location tracking and crash reporting.</p>
-  <p>Change either choice through Settings → Privacy settings. These features depend on the app version and store profile. The app asks you to confirm you are at least 18 to continue.</p>
+  <h2>2. Online profile and cloud backup</h2>
+  <p>The RuStore build and the Russia region in the Google Play build use Yandex Cloud Functions and YDB in Russia for profiles, leaderboards and cloud backups. Other selected regions in the Google Play build use Firebase Authentication and Google Cloud Firestore. Friend connections and requests are available in the Firebase build where supported. In Google Play, leaving your region unspecified keeps the online profile disconnected. Earlier editions may have an existing account in Firebase.</p>
+  <p>To provide the profile and leaderboard, we process your account ID, player code, display name, rank, experience, service completions and other game statistics. Other players may see your display name, code and public game statistics. In Firebase regions the game also processes friend connections, requests and their timestamps. Sign-in credentials and cloud backups are private.</p>
+  <p>A cloud backup includes account-linked gameplay progress, including virtual currency, experience, items, upgrades and tasks. New cloud backups exclude your device settings, region, age confirmation and privacy choices. You can manually update the backup in your profile. Save your recovery code privately if you use the Russian server. For Firebase recovery you can contact the developer. Existing accounts, rankings and backups are not automatically transferred between servers.</p>
+  <p>If you block or report a player, we process the associated account IDs and names, the reason, the time of the report and any details you enter. We use this information for moderation and abuse prevention. Please keep unrelated personal information out of reports.</p>
 
-  <h2>Recipients, security and retention</h2>
-  <p>Google Firebase handles online features. Yandex and participating advertising providers process advertising data, and AppMetrica handles optional usage analytics. RuStore handles store update and review features in its build. Processing may take place outside your country. Firebase requests use HTTPS.</p>
-  <p>Your local progress remains until you clear it or uninstall the game. Your cloud save, profile and account are deleted when you complete account deletion. Reports and moderation restrictions have a 90-day deletion schedule. We may retain information as necessary for a legal obligation. Service providers apply their own retention policies to the data they handle independently.</p>
+  <h2>3. Advertising and analytics</h2>
+  <p>After you confirm your age and accept the terms, the game may request ads through Yandex Mobile Ads. By default the game tells Yandex that you have not consented to personalization. You can opt in separately and turn personalization off in Privacy settings. Ads may continue after you turn personalization off.</p>
+  <p>To serve and measure ads, Yandex and participating advertising providers may process IP addresses, device and app details, ad impressions and interactions, and advertising identifiers if available and used in the applicable mode. Precise location tracking for advertising is disabled in the integration.</p>
+  <p>AppMetrica usage analytics requires a separate choice. If you allow it, AppMetrica may receive device and technical identifiers, information about sessions, and gameplay and ad interaction events. The separate analytics integration disables advertising ID tracking, location tracking and crash reporting. You can withdraw your choice in Privacy settings.</p>
 
-  <h2>Access, correction and deletion</h2>
-  <p>To delete your online profile, use Player Profile → Delete profile. This removes your profile and cloud save, connections and pending requests, your blocks, and the Firebase account. To erase local progress, use Statistics → Erase data. Uninstalling also removes the local save.</p>
-  <p>If you cannot use the app, email <a href="mailto:thorwpersonal@gmail.com?subject=RanksUp%20account%20deletion">thorwpersonal@gmail.com</a> to request deletion. If available, include your player code or UID and display name. Keep login tokens and private recovery codes confidential. We may request additional information to verify ownership. You can use the same contact to ask for access, correction, or other applicable privacy rights.</p>
+  <h2>4. Providers, transfers and retention</h2>
+  <p>Online account data is processed by the providers described above. Firebase Authentication processes data in the United States. The location of Cloud Firestore processing depends on service configuration. Advertising and analytics providers may process data outside your country. RuStore supplies update and review features in its build and applies its own privacy rules.</p>
+  <p>Game server requests use secure connections. Local progress stays on the device until erased. Online profiles and private backups are kept while the account exists or until you request deletion. Reports and moderation records may be kept temporarily after deletion to investigate complaints and prevent abuse. YDB reports have a configured retention of 90 days from creation or update. Firebase moderation records are handled separately. Information may be retained when required by law.</p>
 
-  <p><a href="https://firebase.google.com/support/privacy">Firebase privacy</a> · <a href="https://yandex.com/legal/international_ads_privacy_policy/en/">Yandex Ads privacy</a> · <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">AppMetrica data security</a> · <a href="https://www.rustore.ru/help/legal/privacy-policy-users">RuStore privacy</a></p>
-  <p><a href="privacy-policy_ranksup.html" lang="ru">Русский · Google Play</a> · <a href="privacy-policy-rustore-ranksup.html" lang="ru">Русский · RuStore</a> · <a href="delete-account-ranksup.html">Account deletion</a></p>
+  <h2>5. Your choices and rights</h2>
+  <p>In Player Profile → Delete profile you can delete the online account, profile and cloud backup. Firebase deletion also removes connected friend links and requests. Blocks are removed on the applicable server. To erase local progress, use Statistics → Erase data. If you no longer have access to the app, use the <a href="delete-account-ranksup-en.html">account deletion page</a>.</p>
+  <p>Contact <a href="mailto:thorwpersonal@gmail.com">thorwpersonal@gmail.com</a> to request access, correction, erasure or restriction. Where applicable, you may also object, ask for a portable copy or complain to the relevant supervisory authority. We may ask for information to verify that the account is yours.</p>
+
+  <h2>6. Age and changes</h2>
+  <p>The current version asks you to confirm you are at least 18 to continue. Content ratings are shown separately in each store. If you believe a minor’s data was provided, please contact us. We update the revision date when this policy changes and request a new choice in the app where necessary.</p>
+
+  <h2>Provider information</h2>
+  <p><a href="https://yandex.cloud/en/docs/overview/concepts/region">Yandex Cloud regions</a> · <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> · <a href="https://yandex.com/legal/international_ads_privacy_policy/en/">Yandex Ads privacy</a> · <a href="https://appmetrica.yandex.com/docs/en/new-users/data-security">AppMetrica data security</a> · <a href="https://www.rustore.ru/help/legal/privacy-policy-users">RuStore privacy</a>.</p>
+  </main>
+  <footer><a href="privacy-policy_ranksup.html">Русский · Google Play</a> · <a href="privacy-policy-rustore-ranksup.html">Русский · RuStore</a> · <a href="terms-ranksup-en.html">Terms of use</a> · <a href="delete-account-ranksup-en.html">Account deletion</a> · <a href="index.html#en">All documents</a></footer>
 </body>
 </html>
