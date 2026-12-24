@@ -38,6 +38,28 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
   font-weight: 750;
 }
 
+.catalog-header {
+  row-gap: 1rem;
+}
+
+.catalog-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .625rem;
+}
+
+.studio-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .875rem;
+}
+
+.studio-avatar {
+  flex: none;
+  border-radius: .65rem;
+}
+
 nav a {
   padding: .375rem .75rem;
   border: 1px solid var(--border);
