@@ -36,16 +36,13 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .brand {
   color: inherit;
   font-weight: 750;
+  display: inline-flex;
+  align-items: center;
+  gap: .625rem;
 }
 
 .catalog-header {
   row-gap: 1rem;
-}
-
-.catalog-header .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: .625rem;
 }
 
 .studio-cover {
@@ -111,6 +108,7 @@ p { color: var(--muted); }
 .app-heading { align-items: center; }
 .app-heading p { max-width: 58ch; }
 .app-heading h1 { overflow-wrap: anywhere; }
+.app-ads-link { margin-top: .75rem; }
 
 .app-icon {
   display: block;
